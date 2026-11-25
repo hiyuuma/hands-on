@@ -1,0 +1,7 @@
+env,model,quant,threads,test,tok_s,stddev,wall_sec,peak_rss_kb,source_log
+VM-CPU,Qwen3-1.7B,Q4_K_M,1,pp512,11.47,0.21,323.59,1549100,logs/cpu_bench_t1.log
+VM-CPU,Qwen3-1.7B,Q4_K_M,1,tg128,2.87,0.04,323.59,1549100,logs/cpu_bench_t1.log
+VM-CPU,Qwen3-1.7B,Q4_K_M,2,pp512,14.53,0.30,279.42,1462620,logs/cpu_bench_t2.log
+VM-CPU,Qwen3-1.7B,Q4_K_M,2,tg128,2.99,0.17,279.42,1462620,logs/cpu_bench_t2.log
+VM-CPU,Qwen3-1.7B,Q4_K_M,4,pp512,29.73,0.99,234.59,1905064,logs/cpu_bench_t4.log
+VM-CPU,Qwen3-1.7B,Q4_K_M,4,tg128,3.61,2.55,234.59,1905064,logs/cpu_bench_t4.log

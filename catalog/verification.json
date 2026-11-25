@@ -1,0 +1,567 @@
+{
+  "passed": true,
+  "json_count": 386,
+  "csv_data_rows": 386,
+  "json_csv_all_fields_equal": true,
+  "summary_aggregates_equal": true,
+  "sheet_inventory_equal": true,
+  "source_cell_and_projection_coverage_equal": true,
+  "unique_ids": true,
+  "first_ten_verified": true,
+  "input_sha256_unchanged": {
+    "cloud-hands-on-1year-plan.xlsx": true,
+    "cloud-learning-300-plan.xlsx": true,
+    "LLM-tool-setup.xlsx": true
+  },
+  "expected_counts": {
+    "cloud-hands-on-1year-plan.xlsx": 65,
+    "cloud-learning-300-plan.xlsx": 300,
+    "LLM-tool-setup.xlsx": 21
+  },
+  "count_differences": {
+    "cloud-hands-on-1year-plan.xlsx": 0,
+    "cloud-learning-300-plan.xlsx": 0,
+    "LLM-tool-setup.xlsx": 0
+  },
+  "lt_known_completed": 12,
+  "lt_actual_completed": 12,
+  "lt_known_completed_matches": true,
+  "mirror_comparison": {
+    "matched_rows": 300,
+    "unmatched_integrated_rows": 0,
+    "cloud_specific_rows": 300,
+    "all_columns_equal": true
+  },
+  "statistics": {
+    "total": 386,
+    "source_file": {
+      "LLM-tool-setup.xlsx": 21,
+      "cloud-hands-on-1year-plan.xlsx": 65,
+      "cloud-learning-300-plan.xlsx": 300
+    },
+    "source_sheet": {
+      "LLM-tool-setup.xlsx / 進捗管理": 21,
+      "cloud-hands-on-1year-plan.xlsx / 02_ハンズオン一覧": 65,
+      "cloud-learning-300-plan.xlsx / AWS_100": 100,
+      "cloud-learning-300-plan.xlsx / Azure_100": 100,
+      "cloud-learning-300-plan.xlsx / GoogleCloud_100": 100
+    },
+    "cloud": {
+      "AWS": 126,
+      "Azure": 120,
+      "GCP": 119,
+      "Oracle(OCI)": 8,
+      "なし": 1,
+      "複数": 12
+    },
+    "service": {
+      "AWS Amplify": 1,
+      "AWS AppSync": 1,
+      "AWS Backup": 1,
+      "AWS Batch": 1,
+      "AWS Billing / Cost Management": 2,
+      "AWS CDK": 2,
+      "AWS CI/CD / CodeBuild / CodeDeploy / X-Ray": 6,
+      "AWS Cloud Quest": 3,
+      "AWS CloudFormation": 2,
+      "AWS CloudTrail": 1,
+      "AWS Config": 1,
+      "AWS Direct Connect": 1,
+      "AWS Elastic Beanstalk": 1,
+      "AWS Global Accelerator": 1,
+      "AWS Glue": 2,
+      "AWS IAM": 4,
+      "AWS KMS": 1,
+      "AWS Lambda / API Gateway": 5,
+      "AWS Organizations / Control Tower": 2,
+      "AWS Outposts": 1,
+      "AWS Security / Zero Trust": 6,
+      "AWS SimuLearn": 2,
+      "AWS Step Functions": 2,
+      "AWS Systems Manager": 1,
+      "AWS Transit Gateway": 1,
+      "AWS WAF": 1,
+      "AWS Well-Architected / CAF": 4,
+      "AWS 基礎・横断": 6,
+      "AWS 認定学習": 11,
+      "Agent Development Kit / Agent Engine": 2,
+      "Amazon Bedrock": 8,
+      "Amazon Bedrock AgentCore / Agents": 3,
+      "Amazon CloudFront": 1,
+      "Amazon CloudWatch / Observability": 4,
+      "Amazon DynamoDB": 2,
+      "Amazon EBS": 1,
+      "Amazon EC2 / Auto Scaling": 2,
+      "Amazon ECS / Fargate": 3,
+      "Amazon EFS": 1,
+      "Amazon EKS / Karpenter": 3,
+      "Amazon ElastiCache": 1,
+      "Amazon EventBridge": 2,
+      "Amazon GuardDuty": 1,
+      "Amazon OpenSearch": 1,
+      "Amazon RDS / Aurora": 2,
+      "Amazon Redshift / QuickSight": 3,
+      "Amazon Route 53": 1,
+      "Amazon S3": 2,
+      "Amazon SQS / SNS": 2,
+      "Amazon SageMaker": 4,
+      "Amazon VPC": 5,
+      "Apigee": 1,
+      "App Engine": 1,
+      "Azure AI Foundry / OpenAI": 7,
+      "Azure AI Governance": 2,
+      "Azure AI Language": 2,
+      "Azure AI Search": 6,
+      "Azure AI Services": 2,
+      "Azure AI Speech": 1,
+      "Azure AI Vision": 2,
+      "Azure API Management": 1,
+      "Azure App Service": 3,
+      "Azure Application Gateway / WAF": 1,
+      "Azure Arc": 1,
+      "Azure Bastion": 1,
+      "Azure Container Instances / Registry": 4,
+      "Azure Cosmos DB": 4,
+      "Azure Cost Management": 2,
+      "Azure Data Factory": 2,
+      "Azure Databricks": 1,
+      "Azure Event Grid / Event Hubs": 1,
+      "Azure Firewall": 1,
+      "Azure Functions": 5,
+      "Azure Key Vault": 1,
+      "Azure Kubernetes Service": 3,
+      "Azure Machine Learning": 4,
+      "Azure Migrate": 1,
+      "Azure Monitor / Application Insights": 5,
+      "Azure Policy": 2,
+      "Azure SQL Database": 3,
+      "Azure Service Bus": 1,
+      "Azure Storage": 10,
+      "Azure Synapse Analytics": 2,
+      "Azure Virtual Desktop": 1,
+      "Azure Virtual Machines": 6,
+      "Azure Virtual Network": 5,
+      "Azure Well-Architected / Architecture": 5,
+      "Azure 基礎・横断": 2,
+      "Bicep / ARM": 1,
+      "BigQuery / BigQuery ML": 8,
+      "Bigtable": 1,
+      "Cline": 2,
+      "Cloud Composer": 1,
+      "Cloud DNS": 1,
+      "Cloud IAM / Service Accounts": 3,
+      "Cloud KMS": 1,
+      "Cloud Monitoring / Cloud Logging": 5,
+      "Cloud Run / Cloud Functions": 6,
+      "Dataflow / Dataproc": 3,
+      "Dify": 1,
+      "Elastic Load Balancing": 2,
+      "GCP Billing": 2,
+      "GCP 基礎・横断": 4,
+      "Gemini": 1,
+      "Gemini / Vertex AI": 15,
+      "Git / GitHub Actions / Azure Pipelines": 5,
+      "Google Cloud Data Platform": 4,
+      "Google Cloud IAM": 1,
+      "Google Cloud Infrastructure / Architecture": 9,
+      "Google Cloud 認定学習": 12,
+      "Google Kubernetes Engine": 8,
+      "Google SRE / FinOps": 3,
+      "Hermes Agent": 2,
+      "Identity-Aware Proxy": 1,
+      "LiteLLM": 7,
+      "Microsoft Defender for Cloud": 2,
+      "Microsoft Entra ID / RBAC": 6,
+      "Microsoft Purview": 1,
+      "Microsoft Sentinel": 1,
+      "OpenClaw": 4,
+      "Pub/Sub": 1,
+      "SAP on Azure": 3,
+      "Security Command Center / Cloud Security": 6,
+      "Terraform": 2,
+      "Terraform / Cloud Foundation Toolkit": 5,
+      "VPC / Cloud Load Balancing": 6,
+      "Vertex AI": 10,
+      "複数 基礎・横断": 1
+    },
+    "category": {
+      "AIエージェント": 5,
+      "AI・機械学習": 16,
+      "ID・セキュリティ": 39,
+      "IaC・DevOps": 18,
+      "LLMツール設定": 5,
+      "LLM接続基盤": 10,
+      "LLM運用・コスト管理": 6,
+      "MLOps・AI統制": 6,
+      "RAG・検索": 5,
+      "コスト管理": 2,
+      "コンテナ": 10,
+      "コンピュート": 20,
+      "サーバーレス・連携": 38,
+      "ストレージ・DB": 25,
+      "データ・分析": 38,
+      "ネットワーク": 25,
+      "基礎": 25,
+      "生成AI": 22,
+      "監視・運用": 20,
+      "総合演習": 12,
+      "設計・移行": 21,
+      "認定学習": 18
+    },
+    "lane": {
+      "Muse VM": 357,
+      "OCI": 16,
+      "Modal": 0,
+      "Colab": 1,
+      "Codespaces": 0,
+      "ローカルWindows": 12
+    },
+    "billing_risk": {
+      "無料枠内": 29,
+      "有料リソース必要": 30,
+      "要確認": 327
+    },
+    "priority": {
+      "高": 48,
+      "中": 266,
+      "低": 72
+    },
+    "lt_status": {
+      "保留": 1,
+      "完了": 12,
+      "未着手": 8
+    },
+    "duplicate_group_count": 17,
+    "duplicate_item_count": 35,
+    "first_ten": [
+      "LP-113",
+      "LP-003",
+      "LP-110",
+      "LP-001",
+      "LP-002",
+      "LP-005",
+      "LP-006",
+      "LP-045",
+      "HO-034",
+      "LP-201"
+    ]
+  },
+  "duplicate_groups": [
+    {
+      "group_id": "DUP-001",
+      "item_ids": [
+        "HO-005",
+        "LP-277"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-005",
+            "LP-277"
+          ],
+          "rule": "reviewed_semantic_overlap",
+          "reason": "Gemini+Streamlitの生成AIアプリ開発という同一テーマの日本語/英語表題。公式検索導線側は教材同一性を未確認の実質重複候補",
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-002",
+      "item_ids": [
+        "HO-010",
+        "LP-271",
+        "LP-275"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-010",
+            "LP-271"
+          ],
+          "rule": "normalized_title",
+          "reason": "同一クラウドで正規化タイトルが一致（空白・句読点・末尾の学習パスを除去）",
+          "confidence": "高"
+        },
+        {
+          "item_ids": [
+            "HO-010",
+            "LP-275"
+          ],
+          "rule": "reviewed_semantic_overlap",
+          "reason": "Gemini/Imagen実アプリ構築の日本語/英語表題。Course/Skill badgeの種別差を保持する実質重複候補",
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-003",
+      "item_ids": [
+        "HO-017",
+        "LP-237"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-017",
+            "LP-237"
+          ],
+          "rule": "normalized_title",
+          "reason": "同一クラウドで正規化タイトルが一致（空白・句読点・末尾の学習パスを除去）",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-004",
+      "item_ids": [
+        "HO-022",
+        "LP-008"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-022",
+            "LP-008"
+          ],
+          "rule": "canonical_content_url",
+          "reason": "個別コンテンツの正規化URL一致: https://learn.microsoft.com/ja-jp/training/paths/az-104-manage-compute-resources。再演習や表題差は残す",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-005",
+      "item_ids": [
+        "HO-028",
+        "HO-060"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-028",
+            "HO-060"
+          ],
+          "rule": "canonical_content_url",
+          "reason": "個別コンテンツの正規化URL一致: https://learn.microsoft.com/ja-jp/training/paths/design-implement-microsoft-azure-networking-solutions-az-700。再演習や表題差は残す",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-006",
+      "item_ids": [
+        "HO-029",
+        "LP-009"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-029",
+            "LP-009"
+          ],
+          "rule": "canonical_content_url",
+          "reason": "個別コンテンツの正規化URL一致: https://learn.microsoft.com/ja-jp/training/paths/az-104-manage-virtual-networks。再演習や表題差は残す",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-007",
+      "item_ids": [
+        "HO-033",
+        "LP-215"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-033",
+            "LP-215"
+          ],
+          "rule": "normalized_title",
+          "reason": "同一クラウドで正規化タイトルが一致（空白・句読点・末尾の学習パスを除去）",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-008",
+      "item_ids": [
+        "HO-034",
+        "LP-091"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-034",
+            "LP-091"
+          ],
+          "rule": "reviewed_semantic_overlap",
+          "reason": "AzureでのTerraform基礎。元表のstate/provider/moduleとVNet/VM構築の学習目的が重なる。検索URL側の教材同一性は未確認",
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-009",
+      "item_ids": [
+        "HO-036",
+        "LP-293"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-036",
+            "LP-293"
+          ],
+          "rule": "reviewed_semantic_overlap",
+          "reason": "Google CloudでTerraformを用いたインフラ構築という日本語/英語の同一学習目的。検索URL側は実質重複候補",
+          "confidence": "中"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-010",
+      "item_ids": [
+        "HO-040",
+        "HO-061"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-040",
+            "HO-061"
+          ],
+          "rule": "canonical_content_url",
+          "reason": "個別コンテンツの正規化URL一致: https://learn.microsoft.com/ja-jp/training/paths/deploy-configure-azure-monitor。再演習や表題差は残す",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-011",
+      "item_ids": [
+        "HO-041",
+        "HO-052"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-041",
+            "HO-052"
+          ],
+          "rule": "normalized_title",
+          "reason": "同一クラウドで正規化タイトルが一致（空白・句読点・末尾の学習パスを除去）",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-012",
+      "item_ids": [
+        "HO-042",
+        "HO-053"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-042",
+            "HO-053"
+          ],
+          "rule": "normalized_title",
+          "reason": "同一クラウドで正規化タイトルが一致（空白・句読点・末尾の学習パスを除去）",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-013",
+      "item_ids": [
+        "HO-046",
+        "LP-299"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-046",
+            "LP-299"
+          ],
+          "rule": "normalized_title",
+          "reason": "同一クラウドで正規化タイトルが一致（空白・句読点・末尾の学習パスを除去）",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-014",
+      "item_ids": [
+        "HO-051",
+        "LP-013"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-051",
+            "LP-013"
+          ],
+          "rule": "canonical_content_url",
+          "reason": "個別コンテンツの正規化URL一致: https://learn.microsoft.com/ja-jp/training/paths/design-data-storage-solutions。再演習や表題差は残す",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-015",
+      "item_ids": [
+        "HO-054",
+        "LP-300"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-054",
+            "LP-300"
+          ],
+          "rule": "normalized_title",
+          "reason": "同一クラウドで正規化タイトルが一致（空白・句読点・末尾の学習パスを除去）",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-016",
+      "item_ids": [
+        "HO-059",
+        "LP-216"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "HO-059",
+            "LP-216"
+          ],
+          "rule": "normalized_title",
+          "reason": "同一クラウドで正規化タイトルが一致（空白・句読点・末尾の学習パスを除去）",
+          "confidence": "高"
+        }
+      ]
+    },
+    {
+      "group_id": "DUP-017",
+      "item_ids": [
+        "LP-103",
+        "LP-104"
+      ],
+      "evidence": [
+        {
+          "item_ids": [
+            "LP-103",
+            "LP-104"
+          ],
+          "rule": "reviewed_semantic_overlap",
+          "reason": "AWS Cloud Practitioner Essentialsの日本語実写版/字幕版。同一基礎コースの形式違いで、URLと版の差は保持",
+          "confidence": "中"
+        }
+      ]
+    }
+  ]
+}

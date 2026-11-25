@@ -1,0 +1,702 @@
+[
+ {
+  "no": 1,
+  "domain": "Foundations",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "AWS Skill Builder Learner Guide (Japanese)"
+ },
+ {
+  "no": 2,
+  "domain": "Foundations",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Cloud for Beginners (日本語実写版)"
+ },
+ {
+  "no": 3,
+  "domain": "Foundations",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "AWS Cloud Practitioner Essentials (日本語実写版)"
+ },
+ {
+  "no": 4,
+  "domain": "Foundations",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "AWS Cloud Practitioner Essentials (日本語字幕版)"
+ },
+ {
+  "no": 5,
+  "domain": "Foundations",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "AWS Technical Essentials (日本語)"
+ },
+ {
+  "no": 6,
+  "domain": "Hands-on",
+  "level": "初級",
+  "type": "AWS Cloud Quest",
+  "title": "AWS Cloud Quest: Cloud Practitioner (日本語)"
+ },
+ {
+  "no": 7,
+  "domain": "Hands-on",
+  "level": "初級",
+  "type": "AWS Cloud Quest",
+  "title": "AWS Cloud Quest: クラウドプラクティショナー再認定"
+ },
+ {
+  "no": 8,
+  "domain": "Architecture",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Introduction to the AWS Cloud Adoption Framework (CAF) (日本語字幕版)"
+ },
+ {
+  "no": 9,
+  "domain": "Foundations",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Job Roles in the Cloud (Japanese)"
+ },
+ {
+  "no": 10,
+  "domain": "Security",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "AWS Shared Responsibility Model (Japanese)"
+ },
+ {
+  "no": 11,
+  "domain": "Architecture",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Well-Architected Foundations (Japanese)"
+ },
+ {
+  "no": 12,
+  "domain": "Architecture",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Well-Architected Best Practices (Japanese)"
+ },
+ {
+  "no": 13,
+  "domain": "Foundations",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "AWS Pricing and Cost Management (Japanese)"
+ },
+ {
+  "no": 14,
+  "domain": "Foundations",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "AWS Billing and Cost Management (Japanese)"
+ },
+ {
+  "no": 15,
+  "domain": "Networking",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Introduction to Amazon VPC (Japanese)"
+ },
+ {
+  "no": 16,
+  "domain": "Networking",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "AWS Networking Basics (Japanese)"
+ },
+ {
+  "no": 17,
+  "domain": "Networking",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "Amazon VPC Traffic Mirroring (Japanese)"
+ },
+ {
+  "no": 18,
+  "domain": "Networking",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Elastic Load Balancing (Japanese)"
+ },
+ {
+  "no": 19,
+  "domain": "Networking",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Amazon Route 53 Basics (Japanese)"
+ },
+ {
+  "no": 20,
+  "domain": "Networking",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Direct Connect Primer (Japanese)"
+ },
+ {
+  "no": 21,
+  "domain": "Networking",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS VPN (Japanese)"
+ },
+ {
+  "no": 22,
+  "domain": "Networking",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Transit Gateway (Japanese)"
+ },
+ {
+  "no": 23,
+  "domain": "Networking",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Global Accelerator (Japanese)"
+ },
+ {
+  "no": 24,
+  "domain": "Networking",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Amazon CloudFront (Japanese)"
+ },
+ {
+  "no": 25,
+  "domain": "Compute",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Introduction to Amazon EC2 (Japanese)"
+ },
+ {
+  "no": 26,
+  "domain": "Compute",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Amazon EC2 Auto Scaling (Japanese)"
+ },
+ {
+  "no": 27,
+  "domain": "Compute",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Elastic Load Balancing Essentials (Japanese)"
+ },
+ {
+  "no": 28,
+  "domain": "Compute",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "AWS Lambda Foundations (Japanese)"
+ },
+ {
+  "no": 29,
+  "domain": "Compute",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Fargate Primer (Japanese)"
+ },
+ {
+  "no": 30,
+  "domain": "Compute",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "Amazon ECS Primer (Japanese)"
+ },
+ {
+  "no": 31,
+  "domain": "Compute",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "Amazon EKS Primer (Japanese)"
+ },
+ {
+  "no": 32,
+  "domain": "Compute",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "AWS Elastic Beanstalk (Japanese)"
+ },
+ {
+  "no": 33,
+  "domain": "Compute",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Batch Primer (Japanese)"
+ },
+ {
+  "no": 34,
+  "domain": "Compute",
+  "level": "上級",
+  "type": "Digital course",
+  "title": "AWS Outposts Overview (Japanese)"
+ },
+ {
+  "no": 35,
+  "domain": "Storage",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Introduction to Amazon S3 (Japanese)"
+ },
+ {
+  "no": 36,
+  "domain": "Storage",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "Securing and Protecting Data in Amazon S3 (Japanese)"
+ },
+ {
+  "no": 37,
+  "domain": "Storage",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Amazon EBS Primer (Japanese)"
+ },
+ {
+  "no": 38,
+  "domain": "Storage",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Amazon EFS Primer (Japanese)"
+ },
+ {
+  "no": 39,
+  "domain": "Storage",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Backup Primer (日本語実写版)"
+ },
+ {
+  "no": 40,
+  "domain": "Database",
+  "level": "初級",
+  "type": "Builder Lab",
+  "title": "Introduction to Amazon DynamoDB (Japanese)"
+ },
+ {
+  "no": 41,
+  "domain": "Database",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "DynamoDB for Serverless Applications (Japanese)"
+ },
+ {
+  "no": 42,
+  "domain": "Database",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Introduction to Amazon RDS (Japanese)"
+ },
+ {
+  "no": 43,
+  "domain": "Database",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "Amazon Aurora Service Introduction (Japanese)"
+ },
+ {
+  "no": 44,
+  "domain": "Database",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Introduction to Amazon Redshift (Japanese)"
+ },
+ {
+  "no": 45,
+  "domain": "Database",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "Amazon ElastiCache Primer (Japanese)"
+ },
+ {
+  "no": 46,
+  "domain": "Database",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "Amazon OpenSearch Service Introduction (Japanese)"
+ },
+ {
+  "no": 47,
+  "domain": "Security",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "AWS Security Fundamentals (Japanese)"
+ },
+ {
+  "no": 48,
+  "domain": "Security",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "AWS Identity and Access Management Foundations (Japanese)"
+ },
+ {
+  "no": 49,
+  "domain": "Security",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Organizations Foundations (Japanese)"
+ },
+ {
+  "no": 50,
+  "domain": "Security",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Control Tower Introduction (Japanese)"
+ },
+ {
+  "no": 51,
+  "domain": "Security",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Security Hub Primer (Japanese)"
+ },
+ {
+  "no": 52,
+  "domain": "Security",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Config Primer (Japanese)"
+ },
+ {
+  "no": 53,
+  "domain": "Security",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "AWS CloudTrail Primer (Japanese)"
+ },
+ {
+  "no": 54,
+  "domain": "Security",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "Amazon GuardDuty Primer (Japanese)"
+ },
+ {
+  "no": 55,
+  "domain": "Security",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Key Management Service Primer (Japanese)"
+ },
+ {
+  "no": 56,
+  "domain": "Security",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Secrets Manager Primer (Japanese)"
+ },
+ {
+  "no": 57,
+  "domain": "Security",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS WAF Primer (Japanese)"
+ },
+ {
+  "no": 58,
+  "domain": "Security",
+  "level": "上級",
+  "type": "Workshop",
+  "title": "Threat Modeling the Right Way for Builders Workshop (Japanese)"
+ },
+ {
+  "no": 59,
+  "domain": "Security",
+  "level": "上級",
+  "type": "Exam Prep",
+  "title": "Exam Readiness: AWS Certified Security - Specialty (Japanese)"
+ },
+ {
+  "no": 60,
+  "domain": "Operations",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Introduction to Amazon CloudWatch"
+ },
+ {
+  "no": 61,
+  "domain": "Operations",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Systems Manager (Japanese)"
+ },
+ {
+  "no": 62,
+  "domain": "Operations",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS CloudFormation Primer (Japanese)"
+ },
+ {
+  "no": 63,
+  "domain": "DevOps",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Cloud Development Kit (CDK) Primer (Japanese)"
+ },
+ {
+  "no": 64,
+  "domain": "DevOps",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS CodeBuild (Japanese)"
+ },
+ {
+  "no": 65,
+  "domain": "DevOps",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS CodeDeploy (Japanese)"
+ },
+ {
+  "no": 66,
+  "domain": "DevOps",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS CodePipeline (Japanese)"
+ },
+ {
+  "no": 67,
+  "domain": "Operations",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS X-Ray (Japanese)"
+ },
+ {
+  "no": 68,
+  "domain": "DevOps",
+  "level": "中級",
+  "type": "Digital Classroom",
+  "title": "DevOps Engineering on AWS (日本語)"
+ },
+ {
+  "no": 69,
+  "domain": "Operations",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "Monitoring and Observability on AWS (Japanese)"
+ },
+ {
+  "no": 70,
+  "domain": "Serverless",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "Amazon API Gateway for Serverless Applications"
+ },
+ {
+  "no": 71,
+  "domain": "Serverless",
+  "level": "初級",
+  "type": "Builder Lab",
+  "title": "Introduction to Amazon API Gateway"
+ },
+ {
+  "no": 72,
+  "domain": "Serverless",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Step Functions Primer (Japanese)"
+ },
+ {
+  "no": 73,
+  "domain": "Serverless",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "Amazon EventBridge Primer (Japanese)"
+ },
+ {
+  "no": 74,
+  "domain": "Serverless",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Amazon SQS Primer (Japanese)"
+ },
+ {
+  "no": 75,
+  "domain": "Serverless",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Amazon SNS Primer (Japanese)"
+ },
+ {
+  "no": 76,
+  "domain": "Serverless",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS AppSync Primer (Japanese)"
+ },
+ {
+  "no": 77,
+  "domain": "Serverless",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "AWS Amplify Hosting (Japanese)"
+ },
+ {
+  "no": 78,
+  "domain": "Serverless",
+  "level": "中級",
+  "type": "Builder Lab",
+  "title": "AWS サーバーレスの実証"
+ },
+ {
+  "no": 79,
+  "domain": "Serverless",
+  "level": "中級",
+  "type": "SimuLearn",
+  "title": "SimuLearn: Serverless Application (Japanese)"
+ },
+ {
+  "no": 80,
+  "domain": "Data/AI",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "AWS Foundations: How Amazon SageMaker can Help (日本語字幕版)"
+ },
+ {
+  "no": 81,
+  "domain": "Data/AI",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Exploring Artificial Intelligence Use Cases and Applications (Japanese)"
+ },
+ {
+  "no": 82,
+  "domain": "Data/AI",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Planning a Generative AI Project"
+ },
+ {
+  "no": 83,
+  "domain": "Data/AI",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Amazon Bedrock Getting Started (Japanese)"
+ },
+ {
+  "no": 84,
+  "domain": "Data/AI",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Foundations of Prompt Engineering (Japanese)"
+ },
+ {
+  "no": 85,
+  "domain": "Data/AI",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "Building Generative AI Applications Using Amazon Bedrock (Japanese)"
+ },
+ {
+  "no": 86,
+  "domain": "Data/AI",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "Practical Data Science with Amazon SageMaker"
+ },
+ {
+  "no": 87,
+  "domain": "Data/AI",
+  "level": "初級",
+  "type": "Digital course",
+  "title": "Amazon QuickSight Introduction (Japanese)"
+ },
+ {
+  "no": 88,
+  "domain": "Data/AI",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "AWS Glue Introduction (Japanese)"
+ },
+ {
+  "no": 89,
+  "domain": "Data/AI",
+  "level": "中級",
+  "type": "Digital course",
+  "title": "Amazon Athena Primer (Japanese)"
+ },
+ {
+  "no": 90,
+  "domain": "Exam Prep",
+  "level": "初級",
+  "type": "Official Practice Question Set",
+  "title": "Official Practice Question Set: AWS Certified Cloud Practitioner (CLF-C02 - 日本語)"
+ },
+ {
+  "no": 91,
+  "domain": "Exam Prep",
+  "level": "初級",
+  "type": "Exam Prep Summary",
+  "title": "Exam Prep Summary: AWS Certified Cloud Practitioner (CLF-C02 - 日本語)"
+ },
+ {
+  "no": 92,
+  "domain": "Exam Prep",
+  "level": "中級",
+  "type": "Official Practice Question Set",
+  "title": "Official Practice Question Set: AWS Certified Solutions Architect - Associate (SAA-C03 - 日本語)"
+ },
+ {
+  "no": 93,
+  "domain": "Exam Prep",
+  "level": "中級",
+  "type": "Official Practice Question Set",
+  "title": "Official Practice Question Set: AWS Certified Developer - Associate (DVA-C02 - 日本語)"
+ },
+ {
+  "no": 94,
+  "domain": "Exam Prep",
+  "level": "中級",
+  "type": "Domain Review",
+  "title": "Domain 1 Review: AWS Certified Developer - Associate (DVA-C02 - 日本語)"
+ },
+ {
+  "no": 95,
+  "domain": "Exam Prep",
+  "level": "中級",
+  "type": "Official Practice Question Set",
+  "title": "Official Practice Question Set: AWS Certified CloudOps Engineer - Associate (SOA-C03 - 日本語)"
+ },
+ {
+  "no": 96,
+  "domain": "Exam Prep",
+  "level": "中級",
+  "type": "Domain Practice",
+  "title": "Domain 1 Practice: AWS Certified CloudOps Engineer - Associate (SOA-C03 - 日本語)"
+ },
+ {
+  "no": 97,
+  "domain": "Exam Prep",
+  "level": "上級",
+  "type": "Official Practice Question Set",
+  "title": "Official Practice Question Set: AWS Certified Solutions Architect - Professional (SAP-C02 - 日本語)"
+ },
+ {
+  "no": 98,
+  "domain": "Exam Prep",
+  "level": "上級",
+  "type": "Domain Practice",
+  "title": "Domain 2 Practice: AWS Certified Solutions Architect - Professional (SAP-C02 - 日本語)"
+ },
+ {
+  "no": 99,
+  "domain": "Exam Prep",
+  "level": "初級",
+  "type": "Official Practice Exam",
+  "title": "Official Practice Exam: AWS Certified AI Practitioner (AIF-C01 - 日本語)"
+ },
+ {
+  "no": 100,
+  "domain": "Exam Prep",
+  "level": "初級",
+  "type": "Official Practice Question Set",
+  "title": "Official Practice Question Set: AWS Certified AI Practitioner (AIF-C01 - 日本語)"
+ }
+]

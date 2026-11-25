@@ -1,0 +1,14 @@
+{
+ "applied_skills_total": 37,
+ "applied_skills_azure_related": 21,
+ "exercise_units_total_all_products": 2367,
+ "azure_exercise_modules": 513,
+ "azure_exercise_modules_by_basis": {
+  "product": 508,
+  "title_only": 5
+ },
+ "exercise_units_in_azure_modules": 798,
+ "modules_total_api": 3473,
+ "units_total_api": 28004,
+ "modules_with_exercises_all_products": 1388
+}

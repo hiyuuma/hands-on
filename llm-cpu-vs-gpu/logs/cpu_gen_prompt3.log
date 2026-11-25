@@ -1,0 +1,67 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\| 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b1-81f21f4
+model      : /home/hatch/.cache/llm-bench/models/Qwen3-1.7B-Q4_K_M.gguf
+ftype      : Q4_K - Medium
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> Pythonで、容量上限付きのLRUキャッシュを実装するコードを書いてください。getとputの両方を備え、使い方の簡単な説明も添えてください。
+もちろんです！以下は、Pythonで**容量上限付きのLRU（Least Recently Used）キャッシュ**を実装するコードです。`get`と`put`の両方を備え、簡単な使い方の説明も添えてあります。
+
+---
+
+### ✅ ライブラリのインポート
+
+```python
+from collections import OrderedDict
+```
+
+---
+
+### ✅ LRUキャッシュのクラス定義
+
+```python
+class LRUCache:
+    def __init__(self, capacity):
+        self.capacity = capacity
+        self.cache = OrderedDict()
+
+    def put(self, key, value):
+        if key in self.cache:
+            # キーが存在する場合、値を更新
+            self.cache[key] = value
+            # 最近使用の順序を更新
+            self.cache.move_to_end(key)
+        else:
+            # キーが存在しない場合、新しいキーを追加
+            if len(self.cache) >= self.capacity:
+                # キャッシュが満了している場合、古いキーを削除
+                self.cache.popitem(last=False)
+            self.cache[key] = value
+            # 最近使用の順序を更新
+
+[ Prompt: 8.8 t/s | Generation: 1.8 t/s ]
+
+
+Exiting...
+WALL_SEC 162.67
+PEAK_RSS_KB 2043060

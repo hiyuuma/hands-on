@@ -1,0 +1,8 @@
+env,engine,model,precision,test,value_tok_s,wall_sec,note,source_log
+Modal-A100-40GB,vLLM 0.11.0,Qwen3-1.7B,BF16,input_est,750.90,0.68,vLLM表示の推定入力速度（512トークン入力+128出力の単一リクエスト）,logs/modal_vllm_run.log
+Modal-A100-40GB,vLLM 0.11.0,Qwen3-1.7B,BF16,output_est,187.72,0.68,vLLM表示の推定出力速度,logs/modal_vllm_run.log
+Modal-A100-40GB,vLLM 0.11.0,Qwen3-1.7B,BF16,load,,107.2,モデルDL+エンジン初期化を含む,logs/modal_vllm_run.log
+Modal-A100-40GB,vLLM 0.11.0,Qwen3-8B,BF16,input_est,279.74,1.83,vLLM表示の推定入力速度（512トークン入力+128出力の単一リクエスト）,logs/modal_vllm_run.log
+Modal-A100-40GB,vLLM 0.11.0,Qwen3-8B,BF16,output_est,69.93,1.83,vLLM表示の推定出力速度,logs/modal_vllm_run.log
+Modal-A100-40GB,vLLM 0.11.0,Qwen3-8B,BF16,load,,169.7,モデルDL+エンジン初期化を含む,logs/modal_vllm_run.log
+Modal-A100-40GB,llama.cpp(CUDA),Qwen3-1.7B,Q4_K_M,llama-bench,-,,"未達: イメージビルド時のリンクエラーを解消できず計測できなかった",logs/modal_run_attempt1_failed.log ほか

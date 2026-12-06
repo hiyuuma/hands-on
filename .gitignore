@@ -1,3 +1,6 @@
 .venv/
 __pycache__/
 search-engine/
+
+# Billing console PDFs can embed the billing account ID in link URLs (removed 2026-12-06)
+gcp-cloud-run/screenshots/billing_*.pdf
